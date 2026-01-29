@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <title>Hello World with Live Time</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    #time {
+      margin-top: 10px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Hello World</h1>
+
+  <div id="time"></div>
+
+  <script>
+    function updateTime() {
+      const now = new Date();
+      document.getElementById('time').textContent =
+        '當前時間：' + now.toLocaleString();
+    }
+
+    // 立即顯示一次
+    updateTime();
+    // 每秒更新
+    setInterval(updateTime, 1000);
+  </script>
+
+</body>
+</html>
